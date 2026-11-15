@@ -13,6 +13,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
     <link rel="manifest" href="images/favicon/site.webmanifest">
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <script src="publication-previews.js" defer></script>
   </head>
 
   <body>
@@ -25,16 +26,18 @@
                 <p class="name" style="text-align: center;">
                   Chun Gu - 顾淳
                 </p>
-                <p>I'm a first-year Ph.D. student at Fudan University under the supervision of
+                <p style="text-align:center">
+                  <a href="mailto:cgu19@fudan.edu.cn">email</a> &nbsp;/&nbsp;
+                  <a href="https://github.com/SuLvXiangXin/">github</a> &nbsp;/&nbsp;
+                  <a href="https://scholar.google.com/citations?user=cWXTnT0AAAAJ">google scholar</a>
+                </p>
+                <p>I'm a third-year Ph.D. student at Fudan University and Shanghai Innovation Institute (SII), advised by
                 <a href="https://lzrobots.github.io/">Prof. Li Zhang</a>.
                 </p>
                 <p>
-                  I'm interested in Computer Vision and Graphics, especially in 3D reconstruction.
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:cgu19@fudan.edu.cn">Email</a> &nbsp/&nbsp
-                  <a href="https://github.com/SuLvXiangXin/">Github</a> &nbsp/&nbsp
-                  <a href="https://scholar.google.com/citations?user=cWXTnT0AAAAJ">Google Scholar</a>
+                  I work on embodied intelligence by building complete robot systems.
+                  That includes low-level whole-body control for humanoids and higher-level systems for manipulation and navigation.
+                  My earlier work was in 3D computer vision and graphics, mostly on 3D reconstruction.
                 </p>
               </td>
               <td style="padding:2.5%;width:40%;max-width:40%">
@@ -50,8 +53,244 @@
             </tr>
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      
-      <tr onmouseout="tensoflow_stop()" onmouseover="tensoflow_start()">
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+                 poster="images/x-wbc/capture.jpg" data-src="images/x-wbc/teaser.mp4"
+                 aria-label="X-WBC cross-embodiment humanoid control"></video>
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://logosintelligencelab.github.io/x-wbc/">
+            <span class="papertitle">X-WBC: A Cross-Embodiment Foundation Model for Humanoid Whole-Body Control</span>
+          </a>
+          <br>
+          <a href="https://juntongz.github.io/">Juntong Zhang</a>,
+          <strong>Chun Gu</strong>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>CoRL</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2609.15213">arXiv</a> /
+          <a href="https://logosintelligencelab.github.io/x-wbc/">project page</a> /
+          <a href="https://github.com/LogosIntelligenceLab/x-wbc">github</a>
+          <p>A shared motion Transformer and robot-specific adapters enable whole-body control across humanoids with different morphologies.</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+                 poster="images/x-world/capture.jpg" data-src="images/x-world/teaser.mp4"
+                 aria-label="X-World dual-arm pouring"></video>
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://logosintelligencelab.github.io/X-World/">
+            <span class="papertitle">X-World: Transferring Video Priors to Variable-View Robot Control</span>
+          </a>
+          <br>
+          <strong>Chun Gu</strong>,
+          <a href="https://waboutme.github.io/">Xiaofei Wei</a>,
+          <a href="https://openreview.net/profile?id=~Yiming_Chen9">Yiming Chen</a>,
+          <a href="https://juntongz.github.io/">Juntong Zhang</a>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>arXiv</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2610.34105">arXiv</a> /
+          <a href="https://logosintelligencelab.github.io/X-World/">project page</a> /
+          <a href="https://github.com/LogosIntelligenceLab/X-World">github</a>
+          <p>X-World transfers pretrained video features to robot control across camera configurations and action spaces, with experiments on real dual-arm manipulation tasks.</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+                 poster="images/tide/capture.jpg" data-src="images/tide/teaser.mp4"
+                 aria-label="TIDE robot towel folding"></video>
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://logosintelligencelab.github.io/TIDE/">
+            <span class="papertitle">Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation</span>
+          </a>
+          <br>
+          <strong>Chun Gu*</strong>,
+          <a href="https://waboutme.github.io/">Xiaofei Wei*</a>,
+          <a href="https://openreview.net/profile?id=~Yiming_Chen9">Yiming Chen</a>,
+          <a href="https://zbozhou.github.io/">Bozhou Zhang</a>,
+          <a href="https://juntongz.github.io/">Juntong Zhang</a>,
+          <a href="https://xiatian-zhu.github.io/">Xiatian Zhu</a>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>arXiv</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2610.29264">arXiv</a> /
+          <a href="https://logosintelligencelab.github.io/TIDE/">project page</a> /
+          <a href="https://github.com/LogosIntelligenceLab/TIDE">github</a>
+          <p>TIDE fine-tunes a robot manipulation policy during deployment using both human interventions and autonomous robot experience.</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+                 poster="images/smr/capture.jpg" data-src="images/smr/teaser.mp4"
+                 aria-label="SMR humanoid motion retargeting"></video>
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://logosintelligencelab.github.io/SMR/">
+            <span class="papertitle">SMR: Learning streaming motion retargeting for humanoids from human semantic</span>
+          </a>
+          <br>
+          <strong>Chun Gu</strong>,
+          <a href="https://juntongz.github.io/">Juntong Zhang</a>,
+          <a href="https://sii-whaleice.github.io/">Jingyu Li</a>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>arXiv</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2610.29169">arXiv</a> /
+          <a href="https://logosintelligencelab.github.io/SMR/">project page</a> /
+          <a href="https://github.com/LogosIntelligenceLab/SMR">github</a>
+          <p>SMR trains a causal motion retargeter on physics-based expert trajectories to produce humanoid control references from streaming human motion.</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+                 poster="images/fdm/capture.jpg" data-src="images/fdm/teaser.mp4"
+                 aria-label="Forward Dynamics Models robot manipulation"></video>
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://logosintelligencelab.github.io/FDM/">
+            <span class="papertitle">Forward Dynamics Models</span>
+          </a>
+          <br>
+          <a href="https://xiao10ma.github.io/">Zipei Ma</a>,
+          <a href="https://selfspin.github.io/">Junzhe Jiang</a>,
+          Jiahui Zhang,
+          <a href="https://juntongz.github.io/">Juntong Zhang</a>,
+          <strong>Chun Gu</strong>,
+          <a href="https://zbozhou.github.io/">Bozhou Zhang</a>,
+          Jiankang Deng,
+          <a href="https://xiatian-zhu.github.io/">Xiatian Zhu</a>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>arXiv</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2610.13117">arXiv</a> /
+          <a href="https://logosintelligencelab.github.io/FDM/">project page</a> /
+          <a href="https://github.com/LogosIntelligenceLab/FDM">github</a>
+          <p>Forward Dynamics Models use future-state prediction to supervise robot policies during training and generate actions directly at deployment.</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+                 poster="images/mola/capture.jpg" data-src="images/mola/teaser.mp4"
+                 aria-label="MoLA real-world manipulation"></video>
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://logosintelligencelab.github.io/MoLA/">
+            <span class="papertitle">From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation</span>
+          </a>
+          <br>
+          Yajie Li*, <a href="https://zbozhou.github.io/">Bozhou Zhang*</a>,
+          <strong>Chun Gu</strong>,
+          <a href="https://xiao10ma.github.io/">Zipei Ma</a>,
+          Jiahui Zhang,
+          Jiankang Deng,
+          <a href="https://xiatian-zhu.github.io/">Xiatian Zhu</a>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>ICML</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2605.12167">arXiv</a> /
+          <a href="https://icml.cc/virtual/2026/poster/66091">ICML</a> /
+          <a href="https://logosintelligencelab.github.io/MoLA/">project page</a> /
+          <a href="https://github.com/LogosIntelligenceLab/MoLA">github</a> /
+          <a href="https://huggingface.co/LeeLiaoLiao/MoLA-ckpt">checkpoints</a>
+          <p>MoLA learns complementary motion, depth, and semantic cues from predicted visual transitions to turn imagined futures into robot actions.</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+                 poster="images/navol/capture.jpg" data-src="images/navol/teaser.mp4"
+                 aria-label="NavOL quadruped navigation"></video>
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://logosintelligencelab.github.io/NavOL/">
+            <span class="papertitle">NavOL: Navigation Policy with Online Imitation Learning</span>
+          </a>
+          <br>
+          <a href="https://waboutme.github.io/">Xiaofei Wei*</a>,
+          <strong>Chun Gu*</strong>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>ICML</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2605.11762">arXiv</a> /
+          <a href="https://icml.cc/virtual/2026/poster/63657">ICML</a> /
+          <a href="https://logosintelligencelab.github.io/NavOL/">project page</a> /
+          <a href="https://github.com/LogosIntelligenceLab/NavOL">github</a> /
+          <a href="https://huggingface.co/datasets/WAboutme/NavOL">models &amp; data</a>
+          <p>NavOL trains a visual navigation policy on its own simulated rollouts with corrections from a global planner, then deploys it on a real quadruped without fine-tuning.</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+                 poster="images/prophrl/capture.jpg" data-src="images/prophrl/teaser.mp4"
+                 aria-label="ProphRL bowl placement"></video>
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://logosintelligencelab.github.io/ProphRL/">
+            <span class="papertitle">Reinforcing Action Policies by Prophesying</span>
+          </a>
+          <br>
+          Jiahui Zhang*, Ze Huang*,
+          <strong>Chun Gu</strong>,
+          <a href="https://xiao10ma.github.io/">Zipei Ma</a>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>arXiv</em>, 2025
+          <br>
+          <a href="https://arxiv.org/abs/2511.20633">arXiv</a> /
+          <a href="https://logosintelligencelab.github.io/ProphRL/">project page</a> /
+          <a href="https://github.com/LogosIntelligenceLab/ProphRL">github</a>
+          <p>ProphRL uses an action-conditioned video world model as a simulator to improve flow-based robot policies through reinforcement learning.</p>
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+          <img src="images/irgs-plus-plus/capture.jpg" alt="IRGS++ scene point cloud, surface normals, indirect illumination, and global illumination" width="160" height="102">
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/abs/2607.22780">
+            <span class="papertitle">Inter-Reflective Gaussian Splatting for Robust and Efficient Inverse Rendering</span>
+          </a>
+          <br>
+          <strong>Chun Gu</strong>,
+          <a href="https://waboutme.github.io/">Xiaofei Wei</a>,
+          Zixuan Zeng,
+          <a href="https://yaoyuxuanyyds.github.io/">Yuxuan Yao</a>,
+          <a href="https://lzrobots.github.io/">Li Zhang</a>
+          <br>
+          <em>arXiv</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2607.22780">arXiv</a>
+          <p>IRGS++ models inter-reflections in scenes with glossy and metallic materials using differentiable 2D Gaussian ray tracing. It uses mesh-based visibility queries to speed up relighting.</p>
+        </td>
+      </tr>
+
+      <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
           <img src="images/tensoflow/capture.jpg" alt="clean-usnob" width="160">
         </td>
@@ -69,7 +308,7 @@
           <br>
           <a href="https://arxiv.org/abs/2503.18328">arXiv</a>
           /
-          <a href="https://github.com/fudan-zvg/tensoflow">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/tensoflow"></span></a>
+          <a href="https://github.com/fudan-zvg/tensoflow">github</a>
           <p></p>
           <p>
             In this paper, we introduce a spatially and directionally aware importance sampler for the rendering equation to accurately and flexibly capture the unconstrained complexity of a typical scene.
@@ -77,25 +316,11 @@
         </td>
       </tr>
 
-      <tr onmouseout="irgs_stop()" onmouseover="irgs_start()">
+      <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two" id='irgs'><video  width=100% height=100% muted autoplay loop>
-            <source src="images/irgs/teaser.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src='images/irgs/capture.jpg' width="160">
-          </div>
-          <script type="text/javascript">
-            function irgs_start() {
-              document.getElementById('irgs').style.opacity = "1";
-            }
-  
-            function irgs_stop() {
-              document.getElementById('irgs').style.opacity = "0";
-            }
-            irgs_stop()
-          </script>
+          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+                 poster="images/irgs/capture.jpg" data-src="images/irgs/teaser.mp4"
+                 aria-label="IRGS inverse rendering and scene relighting"></video>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <a href="https://fudan-zvg.github.io/IRGS">
@@ -114,7 +339,9 @@
           /
           <a href="https://fudan-zvg.github.io/IRGS">project page</a>
           /
-          <a href="https://github.com/fudan-zvg/IRGS">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/IRGS"></span></a>
+          <a href="https://github.com/fudan-zvg/IRGS">github
+            <img class="github-stars" src="https://img.shields.io/github/stars/fudan-zvg/IRGS?style=social" alt="GitHub stars">
+          </a>
           <p></p>
           <p>
             In this paper, we introduce inter-reflective Gaussian splatting for inverse rendering. We apply the full rendering equation without simplification and compute incident radiance on the fly using the proposed differentiable 2D Gaussian ray tracing. 
@@ -135,9 +362,13 @@
           <br>
           <em>Open-source Project</em>
           <br>
-          <a href="https://github.com/fudan-zvg/gaussian-raytracing">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/gaussian-raytracing"></span></a>
+          <a href="https://github.com/fudan-zvg/gaussian-raytracing">github
+            <img class="github-stars" src="https://img.shields.io/github/stars/fudan-zvg/gaussian-raytracing?style=social" alt="GitHub stars">
+          </a>
           /
-          <a href="https://github.com/fudan-zvg/gtracer">gstracer backend  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/gtracer"></span></a>
+          <a href="https://github.com/fudan-zvg/gtracer">github (gstracer backend)
+            <img class="github-stars" src="https://img.shields.io/github/stars/fudan-zvg/gtracer?style=social" alt="GitHub stars">
+          </a>
           <p></p>
           <p>
             An implementation of 3D Gaussian Ray Tracing, inspired by the work 3D Gaussian Ray Tracing: Fast Tracing of Particle Scenes.
@@ -145,25 +376,11 @@
         </td>
       </tr>
 
-      <tr onmouseout="gslidar_stop()" onmouseover="gslidar_start()">
+      <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two" id='gslidar'><video  width=100% height=100% muted autoplay loop>
-            <source src="images/gslidar/teaser.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src='images/gslidar/capture.jpg' width="160">
-          </div>
-          <script type="text/javascript">
-            function gslidar_start() {
-              document.getElementById('gslidar').style.opacity = "1";
-            }
-  
-            function gslidar_stop() {
-              document.getElementById('gslidar').style.opacity = "0";
-            }
-            gslidar_stop()
-          </script>
+          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+                 poster="images/gslidar/capture.jpg" data-src="images/gslidar/teaser.mp4"
+                 aria-label="GS-LiDAR lidar point cloud generation"></video>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <a href="https://github.com/fudan-zvg/gs-lidar">
@@ -179,7 +396,9 @@
           <br>
           <a href="https://arxiv.org/abs/2501.13971">arXiv</a>
           /
-          <a href="https://github.com/fudan-zvg/gs-lidar">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/gs-lidar"></span></a>
+          <a href="https://github.com/fudan-zvg/gs-lidar">github
+            <img class="github-stars" src="https://img.shields.io/github/stars/fudan-zvg/gs-lidar?style=social" alt="GitHub stars">
+          </a>
           <p></p>
           <p>
             A novel framework for generating realistic LiDAR point clouds with panoramic Gaussian splatting.
@@ -187,25 +406,11 @@
         </td>
       </tr>
       
-      <tr onmouseout="refgs_stop()" onmouseover="refgs_start()">
+      <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two" id='ref_gaussian'><video  width=100% height=100% muted autoplay loop>
-            <source src="images/ref-gaussian/teaser.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src='images/ref-gaussian/capture.jpg' width="160">
-          </div>
-          <script type="text/javascript">
-            function refgs_start() {
-              document.getElementById('ref_gaussian').style.opacity = "1";
-            }
-  
-            function refgs_stop() {
-              document.getElementById('ref_gaussian').style.opacity = "0";
-            }
-            refgs_stop()
-          </script>
+          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+                 poster="images/ref-gaussian/capture.jpg" data-src="images/ref-gaussian/teaser.mp4"
+                 aria-label="Ref-Gaussian reflective rendering"></video>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <a href="https://fudan-zvg.github.io/ref-gaussian/">
@@ -224,7 +429,9 @@
           /
           <a href="https://fudan-zvg.github.io/ref-gaussian">project page</a>
           /
-          <a href="https://github.com/fudan-zvg/ref-gaussian">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/ref-gaussian"></span></a>
+          <a href="https://github.com/fudan-zvg/ref-gaussian">github
+            <img class="github-stars" src="https://img.shields.io/github/stars/fudan-zvg/ref-gaussian?style=social" alt="GitHub stars">
+          </a>
           <p></p>
           <p>
             A Reflective Gaussian splatting framework characterized with two components: (I) Physically based deferred rendering; (II) Gaussian-grounded inter-reflection.
@@ -250,7 +457,9 @@
           <br>
           <a href="https://arxiv.org/abs/2404.02148">arXiv</a>
           /
-          <a href="https://github.com/fudan-zvg/diffusion-square">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/diffusion-square"></span></a>
+          <a href="https://github.com/fudan-zvg/diffusion-square">github
+            <img class="github-stars" src="https://img.shields.io/github/stars/fudan-zvg/diffusion-square?style=social" alt="GitHub stars">
+          </a>
           <p></p>
           <p>
             In this paper, we propose to achieve 4D generation from directly sampling the dense multi-view multi-frame observation of dynamic content by composing the estimated score of pretrained video and multi-view diffusion models that have learned strong prior of dynamic and geometry.
@@ -277,25 +486,11 @@
         </p>
       </td>
 
-      <tr onmouseout="tetsplatting_stop()" onmouseover="tetsplatting_start()">
+      <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two" id='tetsplatting'><video  width=100% height=100% muted autoplay loop>
-            <source src="images/tetsplatting/teaser.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src='images/tetsplatting/pipeline.jpg' width="160">
-          </div>
-          <script type="text/javascript">
-            function tetsplatting_start() {
-              document.getElementById('tetsplatting').style.opacity = "1";
-            }
-  
-            function tetsplatting_stop() {
-              document.getElementById('tetsplatting').style.opacity = "0";
-            }
-            tetsplatting_stop()
-          </script>
+          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+                 poster="images/tetsplatting/pipeline.jpg" data-src="images/tetsplatting/teaser.mp4"
+                 aria-label="Tetrahedron Splatting 3D generation"></video>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <a href="https://github.com/fudan-zvg/tet-splatting">
@@ -314,7 +509,9 @@
           /
           <a href="https://fudan-zvg.github.io/tet-splatting/">project page</a>
           /
-          <a href="https://github.com/fudan-zvg/tet-splatting">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/tet-splatting"></span></a>
+          <a href="https://github.com/fudan-zvg/tet-splatting">github
+            <img class="github-stars" src="https://img.shields.io/github/stars/fudan-zvg/tet-splatting?style=social" alt="GitHub stars">
+          </a>
           <p></p>
           <p>
             Integrating surface-based volumetric rendering within a structured tetrahedral grid, utilizing tetrahedra for splatting.
@@ -323,25 +520,11 @@
       </tr>
 
 
-      <tr onmouseout="pvg_stop()" onmouseover="pvg_start()">
+      <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='pvg'><video  width=100% height=100% muted autoplay loop>
-          <source src="images/pvg/video.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-          </video></div>
-          <img src='images/pvg/capture.jpg' width="160">
-        </div>
-        <script type="text/javascript">
-          function pvg_start() {
-            document.getElementById('pvg').style.opacity = "1";
-          }
-
-          function pvg_stop() {
-            document.getElementById('pvg').style.opacity = "0";
-          }
-          pvg_stop()
-        </script>
+        <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+               poster="images/pvg/capture.jpg" data-src="images/pvg/video.mp4"
+               aria-label="Periodic Vibration Gaussian scene reconstruction"></video>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <a href="https://fudan-zvg.github.io/PVG/">
@@ -354,13 +537,17 @@
         <a href="https://xiatian-zhu.github.io/">Xiatian Zhu</a>,
         <a href="https://lzrobots.github.io/">Li Zhang</a>
         <br>
-        <em>arXiv</em>, 2023
+        <em>IJCV</em>, 2026
         <br>
+        <a href="https://link.springer.com/article/10.1007/s11263-026-02740-3">journal article</a>
+        /
         <a href="https://arxiv.org/abs/2311.18561">arXiv</a>
         /
         <a href="https://fudan-zvg.github.io/PVG/">project page</a>
         /
-        <a href="https://github.com/fudan-zvg/PVG">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/fudan-zvg/PVG"></span></a>
+        <a href="https://github.com/fudan-zvg/PVG">github
+          <img class="github-stars" src="https://img.shields.io/github/stars/fudan-zvg/PVG?style=social" alt="GitHub stars">
+        </a>
         <p></p>
         <p>
          A unified representation model for large-scale dynamic urban scene reconstruction.
@@ -368,26 +555,11 @@
       </td>
     </tr>
 
-
-      <tr onmouseout="r3dg_stop()" onmouseover="r3dg_start()">
+      <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='relightable_3dgs'><video  width=100% height=100% muted autoplay loop>
-          <source src="images/relightable_3DGS/pbr_light.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-          </video></div>
-          <img src='images/relightable_3DGS/capture.jpg' width="160">
-        </div>
-        <script type="text/javascript">
-          function r3dg_start() {
-            document.getElementById('relightable_3dgs').style.opacity = "1";
-          }
-
-          function r3dg_stop() {
-            document.getElementById('relightable_3dgs').style.opacity = "0";
-          }
-          r3dg_stop()
-        </script>
+        <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+               poster="images/relightable_3DGS/capture.jpg" data-src="images/relightable_3DGS/pbr_light.mp4"
+               aria-label="Relightable 3D Gaussian scene lighting"></video>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
         <a href="https://nju-3dv.github.io/projects/Relightable3DGaussian/">
@@ -408,7 +580,9 @@
         /
         <a href="https://nju-3dv.github.io/projects/Relightable3DGaussian/">project page</a>
         /
-        <a href="https://github.com/NJU-3DV/Relightable3DGaussian">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/NJU-3DV/Relightable3DGaussian"></span></a>
+        <a href="https://github.com/NJU-3DV/Relightable3DGaussian">github
+          <img class="github-stars" src="https://img.shields.io/github/stars/NJU-3DV/Relightable3DGaussian?style=social" alt="GitHub stars">
+        </a>
         <p></p>
         <p>
          A novel differentiable point-based rendering framework for material and lighting decomposition from multi-view images, enabling editing, ray-tracing, and real-time relighting of the 3D point cloud.
@@ -417,25 +591,11 @@
     </tr>
 
 
-      <tr onmouseout="zipnerf_stop()" onmouseover="zipnerf_start()">
+      <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-          <div class="one">
-            <div class="two" id='zipnerf_image'><video  width=100% height=100% muted autoplay loop>
-            <source src="images/zipnerf/video.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-            </video></div>
-            <img src='images/zipnerf/capture.jpg' width="160">
-          </div>
-          <script type="text/javascript">
-            function zipnerf_start() {
-              document.getElementById('zipnerf_image').style.opacity = "1";
-            }
-
-            function zipnerf_stop() {
-              document.getElementById('zipnerf_image').style.opacity = "0";
-            }
-            zipnerf_stop()
-          </script>
+          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+                 poster="images/zipnerf/capture.jpg" data-src="images/zipnerf/video.mp4"
+                 aria-label="Zip-NeRF scene rendering"></video>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <a href="https://github.com/SuLvXiangXin/zipnerf-pytorch">
@@ -446,7 +606,9 @@
           <br>
           <em>Open-source Project</em>
           <br>
-          <a href="https://github.com/SuLvXiangXin/zipnerf-pytorch">code  <span class="papertitle"><span style="vertical-align: middle;"><img src="https://img.shields.io/github/stars/SuLvXiangXin/zipnerf-pytorch"></span></a>
+          <a href="https://github.com/SuLvXiangXin/zipnerf-pytorch">github
+            <img class="github-stars" src="https://img.shields.io/github/stars/SuLvXiangXin/zipnerf-pytorch?style=social" alt="GitHub stars">
+          </a>
           <p></p>
           <p>An unofficial pytorch implementation of  <a href="https://arxiv.org/abs/2304.06706">"Zip-NeRF: Anti-Aliased Grid-Based Neural
           Radiance Fields"</a> based on <a href="https://github.com/google-research/multinerf">multinerf</a>.

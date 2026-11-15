@@ -102,26 +102,21 @@ h2 {
   font-weight: 700;
 }
 
+.github-stars {
+  vertical-align: middle;
+}
+
+.publication-preview {
+  display: block;
+  max-width: 100%;
+  object-fit: contain;
+}
+
 .name {
   padding-top: 20px;
   margin: 0;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 32px;
-}
-
-.one {
-  width: 160px;
-  height: 160px;
-  position: relative;
-}
-
-.two {
-  width: 160px;
-  height: 160px;
-  position: absolute;
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
 }
 
 .fade {
