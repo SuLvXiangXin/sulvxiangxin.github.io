@@ -17,7 +17,7 @@
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <table style="width:100%;max-width:880px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
       <tr style="padding:0px">
         <td style="padding:0px">
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
@@ -52,15 +52,15 @@
               </td>
             </tr>
           </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <table class="publications"><tbody>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/x-wbc/capture.jpg" data-src="images/x-wbc/teaser.mp4"
                  aria-label="X-WBC cross-embodiment humanoid control"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://logosintelligencelab.github.io/x-wbc/">
             <span class="papertitle">X-WBC: A Cross-Embodiment Foundation Model for Humanoid Whole-Body Control</span>
           </a>
@@ -78,15 +78,15 @@
         </td>
       </tr>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+      <tr id="x-world">
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/x-world/capture.jpg" data-src="images/x-world/teaser.mp4"
-                 aria-label="X-World dual-arm pouring"></video>
+                 aria-label="X-World demos at 1.6× speed: a Unitree G1 places a pillow on a bed and two UR5e arms hang a towel"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://logosintelligencelab.github.io/X-World/">
-            <span class="papertitle">X-World: Transferring Video Priors to Variable-View Robot Control</span>
+            <span class="papertitle">X-World: Transferring Video Priors to Cross-Embodiment Robot Control</span>
           </a>
           <br>
           <strong>Chun Gu</strong>,
@@ -97,20 +97,20 @@
           <br>
           <em>arXiv</em>, 2026
           <br>
-          <a href="https://arxiv.org/abs/2610.34105">arXiv</a> /
+          <a href="https://arxiv.org/abs/2611.33914">arXiv</a> /
           <a href="https://logosintelligencelab.github.io/X-World/">project page</a> /
           <a href="https://github.com/LogosIntelligenceLab/X-World">github</a>
-          <p>X-World transfers pretrained video features to robot control across camera configurations and action spaces, with experiments on real dual-arm manipulation tasks.</p>
+          <p>X-World adapts a pretrained video model to human and robot demonstrations, enabling a shared policy to control dual-arm UR5e systems and a Unitree G1 humanoid.</p>
         </td>
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/tide/capture.jpg" data-src="images/tide/teaser.mp4"
                  aria-label="TIDE robot towel folding"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://logosintelligencelab.github.io/TIDE/">
             <span class="papertitle">Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation</span>
           </a>
@@ -132,15 +132,15 @@
         </td>
       </tr>
 
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+      <tr id="smr">
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/smr/capture.jpg" data-src="images/smr/teaser.mp4"
-                 aria-label="SMR humanoid motion retargeting"></video>
+                 aria-label="SMR spinning kick: human pose input on the left and the corresponding G1 motion reference on the right"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://logosintelligencelab.github.io/SMR/">
-            <span class="papertitle">SMR: Learning streaming motion retargeting for humanoids from human semantic</span>
+            <span class="papertitle">SMR: Learning Streaming Motion Retargeting from Human Motion Semantics</span>
           </a>
           <br>
           <strong>Chun Gu</strong>,
@@ -153,17 +153,17 @@
           <a href="https://arxiv.org/abs/2610.29169">arXiv</a> /
           <a href="https://logosintelligencelab.github.io/SMR/">project page</a> /
           <a href="https://github.com/LogosIntelligenceLab/SMR">github</a>
-          <p>SMR trains a causal motion retargeter on physics-based expert trajectories to produce humanoid control references from streaming human motion.</p>
+          <p>SMR learns from physics-based experts to generate motion references for humanoids in real time using only current and past human poses.</p>
         </td>
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/fdm/capture.jpg" data-src="images/fdm/teaser.mp4"
                  aria-label="Forward Dynamics Models robot manipulation"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://logosintelligencelab.github.io/FDM/">
             <span class="papertitle">Forward Dynamics Models</span>
           </a>
@@ -188,12 +188,12 @@
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/mola/capture.jpg" data-src="images/mola/teaser.mp4"
                  aria-label="MoLA real-world manipulation"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://logosintelligencelab.github.io/MoLA/">
             <span class="papertitle">From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation</span>
           </a>
@@ -218,12 +218,12 @@
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/navol/capture.jpg" data-src="images/navol/teaser.mp4"
                  aria-label="NavOL quadruped navigation"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://logosintelligencelab.github.io/NavOL/">
             <span class="papertitle">NavOL: Navigation Policy with Online Imitation Learning</span>
           </a>
@@ -244,12 +244,12 @@
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="90" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/prophrl/capture.jpg" data-src="images/prophrl/teaser.mp4"
                  aria-label="ProphRL bowl placement"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://logosintelligencelab.github.io/ProphRL/">
             <span class="papertitle">Reinforcing Action Policies by Prophesying</span>
           </a>
@@ -269,10 +269,10 @@
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <img src="images/irgs-plus-plus/capture.jpg" alt="IRGS++ scene point cloud, surface normals, indirect illumination, and global illumination" width="160" height="102">
+        <td>
+          <img class="full-diagram" src="images/irgs-plus-plus/capture.jpg" alt="IRGS++ scene point cloud, surface normals, indirect illumination, and global illumination">
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://arxiv.org/abs/2607.22780">
             <span class="papertitle">Inter-Reflective Gaussian Splatting for Robust and Efficient Inverse Rendering</span>
           </a>
@@ -291,10 +291,10 @@
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <img src="images/tensoflow/capture.jpg" alt="clean-usnob" width="160">
+        <td>
+          <img src="images/tensoflow/capture.jpg" alt="clean-usnob">
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://github.com/fudan-zvg/tensoflow">
             <span class="papertitle">TensoFlow: Tensorial Flow-based Sampler for Inverse Rendering</span>
           </a>
@@ -317,12 +317,12 @@
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/irgs/capture.jpg" data-src="images/irgs/teaser.mp4"
                  aria-label="IRGS inverse rendering and scene relighting"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://fudan-zvg.github.io/IRGS">
             <span class="papertitle">IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing</span>
           </a>
@@ -350,10 +350,10 @@
       </tr>
       
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <img src="images/gstracer/capture.jpg" alt="clean-usnob" width="160">
+        <td>
+          <img src="images/gstracer/capture.jpg" alt="clean-usnob">
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://github.com/fudan-zvg/gaussian-raytracing">
             <span class="papertitle">An implementation of 3D Gaussian Ray Tracing</span>
           </a>
@@ -377,12 +377,12 @@
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
-                 poster="images/gslidar/capture.jpg" data-src="images/gslidar/teaser.mp4"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
+                 poster="images/gslidar/preview.jpg" data-src="images/gslidar/teaser.mp4"
                  aria-label="GS-LiDAR lidar point cloud generation"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://github.com/fudan-zvg/gs-lidar">
             <span class="papertitle">GS-LiDAR: Generating Realistic LiDAR Point Clouds with Panoramic Gaussian Splatting</span>
           </a>
@@ -407,12 +407,12 @@
       </tr>
       
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/ref-gaussian/capture.jpg" data-src="images/ref-gaussian/teaser.mp4"
                  aria-label="Ref-Gaussian reflective rendering"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://fudan-zvg.github.io/ref-gaussian/">
             <span class="papertitle">Ref-Gaussian: Reflective Gaussian Splatting</span>
           </a>
@@ -440,10 +440,10 @@
       </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <img src="images/diffusion2/teaser.jpg" alt="clean-usnob" width="160">
+        <td>
+          <img class="full-diagram" src="images/diffusion2/teaser.jpg" alt="clean-usnob">
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://github.com/fudan-zvg/diffusion-square">
             <span class="papertitle">Diffusion²: Dynamic 3D Content Generation via Score Composition of Orthogonal Diffusion Models</span>
           </a>
@@ -467,10 +467,11 @@
         </td>
       </tr>
 
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <img src="images/shenlan-sds/shenlan-sds.jpg" alt="clean-usnob" width="160">
+      <tr>
+      <td>
+        <img src="images/shenlan-sds/shenlan-sds.jpg" alt="clean-usnob">
       </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
+      <td>
         <a href="https://www.shenlanxueyuan.com/open/course/225">
           <span class="papertitle">Invited talk at Shenlanxueyuan on 3D generation with SDS</span>
         </a>
@@ -485,14 +486,15 @@
           Providing a brief introduction to the progress in 3D generation using Score Distillation Sampling (SDS).
         </p>
       </td>
+      </tr>
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
-                 poster="images/tetsplatting/pipeline.jpg" data-src="images/tetsplatting/teaser.mp4"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
+                 poster="images/tetsplatting/preview.jpg" data-src="images/tetsplatting/teaser.mp4"
                  aria-label="Tetrahedron Splatting 3D generation"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://github.com/fudan-zvg/tet-splatting">
             <span class="papertitle">Tetrahedron Splatting for 3D Generation</span>
           </a>
@@ -521,12 +523,12 @@
 
 
       <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+      <td>
+        <video class="publication-preview" muted loop playsinline preload="none"
                poster="images/pvg/capture.jpg" data-src="images/pvg/video.mp4"
                aria-label="Periodic Vibration Gaussian scene reconstruction"></video>
       </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
+      <td>
         <a href="https://fudan-zvg.github.io/PVG/">
           <span class="papertitle">Periodic Vibration Gaussian: Dynamic Urban Scene Reconstruction and Real-time Rendering</span>
         </a>
@@ -556,12 +558,12 @@
     </tr>
 
       <tr>
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+      <td>
+        <video class="publication-preview" muted loop playsinline preload="none"
                poster="images/relightable_3DGS/capture.jpg" data-src="images/relightable_3DGS/pbr_light.mp4"
                aria-label="Relightable 3D Gaussian scene lighting"></video>
       </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
+      <td>
         <a href="https://nju-3dv.github.io/projects/Relightable3DGaussian/">
           <span class="papertitle">Relightable 3D Gaussian: Real-time Point Cloud Relighting with BRDF Decomposition and Ray Tracing</span>
         </a>
@@ -592,12 +594,12 @@
 
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <video class="publication-preview" width="160" height="160" muted loop playsinline preload="none"
+        <td>
+          <video class="publication-preview" muted loop playsinline preload="none"
                  poster="images/zipnerf/capture.jpg" data-src="images/zipnerf/video.mp4"
                  aria-label="Zip-NeRF scene rendering"></video>
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://github.com/SuLvXiangXin/zipnerf-pytorch">
             Unofficial implementation of "Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields"</span>
           </a>
@@ -618,10 +620,10 @@
 
 
       <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-          <img src="images/DT-NeRF/depth.jpg" alt="clean-usnob" width="160" height="160">
+        <td>
+          <img src="images/DT-NeRF/depth.jpg" alt="clean-usnob">
         </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
+        <td>
           <a href="https://arxiv.org/abs/2303.09952">
             Single-view Neural Radiance Fields with Depth Teacher</span>
           </a>
